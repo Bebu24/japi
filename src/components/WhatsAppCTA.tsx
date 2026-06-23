@@ -20,7 +20,7 @@ export function WhatsAppCTA({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full bg-japi-rose px-6 py-3 font-semibold text-white transition-opacity hover:opacity-90 ${className}`}
+      className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-japi-rose px-6 py-3 font-semibold text-white transition-opacity hover:opacity-90 ${className}`}
     >
       <svg
         viewBox="0 0 24 24"
