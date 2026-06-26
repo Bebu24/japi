@@ -59,7 +59,7 @@ export function SiteHeader() {
           onClick={() => setOpen((v) => !v)}
           aria-label="Menú"
           aria-expanded={open}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-japi-navy md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-japi-navy outline-none focus-visible:ring-2 focus-visible:ring-japi-rose focus-visible:ring-offset-2 md:hidden"
         >
           <svg
             viewBox="0 0 24 24"
