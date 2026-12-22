@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand palette — sampled from the Japi logo, refine freely */
+  /* Colors from the logo */
   --color-japi-navy: #1a1733;   /* outer ring + body text */
   --color-japi-cream: #f4edcb;  /* logo field / soft backgrounds */
   --color-japi-rose: #d12e63;   /* wordmark + primary CTA */
   --color-japi-green: #1e6b3a;  /* leaf crest accent */
 
-  /* Fonts — values point at the next/font variables set in layout.tsx */
+  /* Set in layout.tsx with next/font */
   --font-display: var(--font-caprasimo);
   --font-body: var(--font-nunito-sans);
 }

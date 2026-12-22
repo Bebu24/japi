@@ -38,7 +38,6 @@ export function SiteHeader() {
           </span>
         </a>
 
-        {/* Desktop nav */}
         <nav className="hidden items-center gap-5 md:flex">
           {categories.map((c) => (
             <a
@@ -53,7 +52,6 @@ export function SiteHeader() {
           <WhatsAppCTA />
         </nav>
 
-        {/* Mobile toggle */}
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
@@ -79,7 +77,6 @@ export function SiteHeader() {
         </button>
       </div>
 
-      {/* Mobile menu */}
       {open && (
         <div className="border-t border-japi-navy/10 bg-white md:hidden">
           <nav className="mx-auto flex max-w-5xl flex-col px-6 py-2">
